@@ -8,4 +8,4 @@ require (
 	go.opentelemetry.io/otel/trace v1.28.0
 )
 
-require github.com/jgolang/errors v0.8.0 // indirect
+require github.com/jgolang/errors v0.9.1 // indirect
